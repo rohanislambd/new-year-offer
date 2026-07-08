@@ -69,3 +69,44 @@ header p{
     margin-bottom: 48px;
 }
 /* <!-- end categories style */
+
+
+/*start midnight party styel */
+.midnight-party-parent{
+    margin-top: 120px;
+    background-image:linear-gradient(#070211, #07021100), url('./images/Vectorrr.png');
+    height: 600px;
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.midnight-party-parent-left{
+    padding: 126px;
+}
+.midnight-party-parent-left h2{
+    font-size: 64px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.midnight-party-parent-left p{
+    font-size: 18px;
+    color: #ffffff91;
+    margin-bottom: 32px;
+}
+.midnight-party-parent-left button{
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border: none;
+    background: none;
+}
+.midnight-party-parent-right img{
+    padding: 68px 136px 6px 0;
+    
+}
+/*end midnight party styel */
