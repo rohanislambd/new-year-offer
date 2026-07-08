@@ -110,3 +110,44 @@ header p{
     
 }
 /*end midnight party styel */
+
+/* start location style */
+.location-parent{
+    margin-top: 120px;
+    height: 482px;
+    border-radius: 16px;
+    background: linear-gradient(
+        to bottom,
+        #ff00001a,
+        #ff000000
+    )
+    
+}
+.location-parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.location-parent-text p{
+    font-weight: bolt;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.location-parent-text p span{
+    color: red;
+}
+.location-parent-text button{
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    padding: 16px 32px;
+    margin-top: 64px;
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+
+}
+/* end location party styel */
