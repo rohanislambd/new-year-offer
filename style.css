@@ -43,3 +43,29 @@ header p{
 
 /* hero style end */
 
+
+/* <!-- start categories style */
+.categories-parent {
+    padding: 0 259px;
+    margin-top: 120px;
+    text-align: center;
+}
+.categories-text h2{
+    font-size: 88px;
+    font-weight: bold;
+    color: #FF0000;
+    margin-bottom: 48px;
+}
+.categories-text-first-p{
+    font-size: 24px;
+    font-weight: 600;
+    color: #FF0000;
+    margin-bottom: 16px;
+}
+.categories-text-second-p{
+    font-size: 48px;
+    font-weight: bold;
+    color: #070211;
+    margin-bottom: 48px;
+}
+/* <!-- end categories style */
